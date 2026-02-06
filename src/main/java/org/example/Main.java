@@ -14,7 +14,7 @@ public class Main {
             System.out.println("i = " + i);
             System.out.println("holitas chicos");
             System.out.println("pepito");
-            System.out.println("lolito");
+            System.out.println("lolitoo");
         }
     }
 }
